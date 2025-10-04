@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Profile Explorer</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: #f6f8fa;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}
+
+#profileContainer {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+#reposContainer {
+  margin-top: 20px;
+}
+
+.repo-card {
+  text-align: left;
+  background: white;
+  padding: 10px;
+  margin: 8px auto;
+  max-width: 600px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1> GitHub Profile Explorer</h1>
+    <input type="text" id="usernameInput" placeholder="Enter GitHub username" />
+    <button onclick="searchProfile()">Search</button>
+
+    <div id="error" class="error"></div>
+    <div id="profileContainer"></div>
+    <div id="reposContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
